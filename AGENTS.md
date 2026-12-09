@@ -164,7 +164,8 @@ show what goes in, and whether the branch is ahead.
   - **Design mode:** questions, decisions and the vision; no code. The mode a session is in when none is named.
   - **Learning mode:** side by side, one step at a time, for a part the owner wants to understand; nothing committed
     unasked.
-  - **Vibe mode:** the agent builds a settled phase in small committed batches while the owner reviews through git.
+  - **Vibe mode:** the agent builds the settled steps the owner names, usually a few of a phase, in small
+    committed batches while the owner reviews through git.
   - **Pop-in mode:** vibe mode with features held back for the owner to write.
   - **Debug mode:** for a bug the owner has seen: reproduced and its cause found from evidence before any code
     changes, the fix waiting for the owner's go and committed only once reviewed.

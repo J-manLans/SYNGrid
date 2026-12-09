@@ -22,12 +22,13 @@ time and waits for the owner before the next, and reviews what the owner wrote. 
 
 ## Vibe mode
 
-The agent builds a whole phase, or the rest of one, once the owner starts it for that phase. First owner and agent
-settle everything the phase needs: its **Settle first**, its open questions, its cases (the **Cases** lines of the
-decisions it builds, and any the talk adds), and any new folder. The owner's review of the tests before their code is
+The agent builds the steps the owner starts it for: usually a few steps of a phase, rarely a whole one. The owner
+names them when the mode starts, and the mode stops there. First owner and agent settle everything those steps need:
+the phase's **Settle first** where it touches them, their open questions, their cases (the **Cases** lines of the
+decisions they build, and any the talk adds), and any new folder. The owner's review of the tests before their code is
 replaced by this: the cases are the owner's rules, agreed before the mode starts.
 
-Then the agent builds the phase without stopping, tests first as always (`writing-tests.md`), in small batches. A
+Then the agent builds those steps without stopping, tests first as always (`writing-tests.md`), in small batches. A
 batch is done when its checks pass, by "What a change runs" in `AGENTS.md`: `./scripts/tidy.sh`, `pytest` and
 `pyright`, and the probes where `checking-behaviour.md` asks for them. Then it is committed, docs about it in the same
 commit, the message carrying what was built, why, and what was run. A question that comes up and blocks nothing is
@@ -38,8 +39,8 @@ A batch that changes what an agent sees or is paid ends with what to train or co
 checks say the code agrees with its tests, not that an agent learns. Such a batch also adds its line to
 `landscape-changes.md`. The has-it-run column moves to **learned** only after the owner's run.
 
-Vibe mode ends when the phase or step it was started for is built. The owner reviews it when they choose, through
-git, and what the review turns up decides what comes next.
+Vibe mode ends when the steps it was started for are built, and never runs on into the next ones. The owner reviews
+it when they choose, through git, and what the review turns up decides what comes next.
 
 ## Pop-in mode
 
