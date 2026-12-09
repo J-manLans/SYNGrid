@@ -140,7 +140,7 @@ show what goes in, and whether the branch is ahead.
   or amended into its batch's commit, before the new change is written, so each review shows only what is new. A
   question about that code is not a say-so; "done" or "commit" is, with nothing new asked.
 - **In vibe and pop-in mode, code is committed per small batch** once its checks pass, docs about it in the same
-  commit; starting the mode for a phase is the say-so.
+  commit; starting the mode for its steps is the say-so.
 - **Docs are the agent's to commit.** Docs not about the code under review are committed when done, naming the files
   (`git commit -- <files>`), so nothing staged goes with them. Docs about the code under review are staged and go in
   one commit with the code. Work that is docs and code together waits whole: none of its docs is committed on its
@@ -159,7 +159,7 @@ show what goes in, and whether the branch is ahead.
 ## How to work with the owner
 
 - **Five modes, switched by name.** The owner names the mode; it lasts until the owner names another ("learning mode
-  for phase 7", "back to design mode"), or until the job it was started for is done: the bug fixed, the phase built.
+  for phase 7", "back to design mode"), or until the job it was started for is done: the bug fixed, the steps built.
   When it is unclear which applies, ask. The docs are the agent's to write in every mode.
   - **Design mode:** questions, decisions and the vision; no code. The mode a session is in when none is named.
   - **Learning mode:** side by side, one step at a time, for a part the owner wants to understand; nothing committed
@@ -223,7 +223,7 @@ show what goes in, and whether the branch is ahead.
 - **Agree on where a new file or folder goes before creating it,** for code, config and the docs outside
   `docs/dev/`. Show the tree it gives and say what sort of thing lives at that level. The owner reads the structure to
   picture the design. This covers renames and moves. In vibe and pop-in mode, a file in a place the code map already
-  has needs no stop; a new folder or a file outside the layout is agreed while the phase is settled. In `docs/dev/`,
+  has needs no stop; a new folder or a file outside the layout is agreed while the steps are settled. In `docs/dev/`,
   the agent's workspace, the agent places, moves and renames files itself, by "Where things go" and "How a doc
   grows", and reports the tree it gives.
 - **Make the work reviewable.** After writing, list each file touched and what changed in it, say what was run and
@@ -295,7 +295,7 @@ HYPOTHESIS_PROFILE=dev pytest              # the invariants searched far; plain 
 |---|---|
 | Ruff's fix and format, `tidy.sh` alone | nothing more |
 | Docs | `./scripts/tidy.sh`, for the line width |
-| The starters, in `starters/` | `npx prettier --ignore-path /dev/null --write` on the changed files |
+| The starters, in `starters/` | `npx prettier --ignore-path /dev/null --prose-wrap always --print-width 120 --write` on the changed files, since the starters have no config of their own |
 | A comment, a docstring, a rename or a move | `pytest` and `pyright`, which catches a missed reference |
 | A refactor meant to keep behaviour | what `docs/dev/procedures/checking-behaviour.md` says |
 | New code or changed behaviour | tests first, as `docs/dev/procedures/writing-tests.md` says, then `pytest` |

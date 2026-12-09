@@ -44,15 +44,16 @@ it when they choose, through git, and what the review turns up decides what come
 
 ## Pop-in mode
 
-Vibe mode with features held back for the owner to write, started by the owner by name for a phase.
+Vibe mode with features held back for the owner to write, started by the owner by name for the steps they name, as
+vibe mode is.
 
-At the end of the phase's design pass, when the owner asks, the agent lists the features the phase builds, and the
-owner picks as many as they want. The agent then builds, as in vibe mode, everything that does not depend on a picked
-feature, and stops where something does. For each picked feature it writes the skeleton: the files, the function and
-method signatures, each with a short `# TODO` comment of its steps (pseudocode where it is complex), what it reads and
-who calls it; and it lists the files and their method names for the owner. The agent writes the feature's tests first,
-as its spec, unless the owner says when starting the mode that they write them; then the tests get the same skeletons
-and go on the list. The agent never asks about the tests.
+When the steps are settled, and the owner asks, the agent lists the features those steps build, and the owner picks as
+many as they want. The agent then builds, as in vibe mode, everything that does not depend on a picked feature, and
+stops where something does. For each picked feature it writes the skeleton: the files, the function and method
+signatures, each with a short `# TODO` comment of its steps (pseudocode where it is complex), what it reads and who
+calls it; and it lists the files and their method names for the owner. The agent writes the feature's tests first, as
+its spec, unless the owner says when starting the mode that they write them; then the tests get the same skeletons and
+go on the list. The agent never asks about the tests.
 
 When the owner says a feature is done, the agent reviews it as in learning mode, commits it as its own commit once its
 checks pass, and builds what waited on it. Everything else, the end included, is as in vibe mode.

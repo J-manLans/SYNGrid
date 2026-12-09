@@ -11,7 +11,8 @@
 - **Mode:** how a stretch of work runs, named by the owner: design, learning, vibe, pop-in or debug.
   - **Design mode:** questions, decisions and the vision, no code.
   - **Learning mode:** side by side, one step at a time, for a part the owner wants to understand.
-  - **Vibe mode:** the agent builds a settled phase in small committed batches.
+  - **Vibe mode:** the agent builds the settled steps the owner names, usually a few of a phase, in
+    small committed batches.
   - **Pop-in mode:** vibe mode with features held back for the owner to write.
   - **Debug mode:** a bug reproduced and its cause found from evidence before any code changes.
 - **Noticed away:** what the owner thought of away from the computer, waiting in `noticed-away.md`.
