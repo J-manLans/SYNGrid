@@ -107,6 +107,14 @@ See: "Delay's frozen orbs stay on the field and block their cell" in `design-dec
   second state would call for a single state feature. The other option raised: a state digit at the bottom of the
   radix identity, which keeps the slot narrower but makes a frozen orb read as another kind.
 
+## Phase 8a: The renderer rework
+
+- **Whether the look is drawn in a prototype before it is built.** The renderer, the HUD and the GUI give SYNGrid a
+  look to design. The agent-docs starter's way is a prototype: every screen and state drawn and tuned in a page of
+  its own, with every value a knob, before the code is written, and kept as the place to try a change. Not carried
+  over with the rest of the starter's working rules, since nothing has needed it yet. Open: whether phases 8a, 8b and
+  9 start from one, and what it would be drawn in. Raised on 2026-12-10.
+
 ## Phase 8b: The modular HUD
 
 - **What the renderer is handed about the HUD.** The idea is a frozen `HudSpec` (a label, a kind and a maximum that

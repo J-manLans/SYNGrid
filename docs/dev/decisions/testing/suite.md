@@ -97,12 +97,14 @@ configuration names torch among the libraries `forkserver` is for.
 
 **Revisit if:** mutmut changes how it isolates workers, or the SB3 tests stop building torch models.
 
-## Tests come first, from the owner's rules (2026-11-07, revised 2026-11-13)
+## Tests come first, from the owner's rules (2026-11-07, revised 2026-12-10)
 
 **Decision:** When new code is added and its rules are decided, the owner states the rules as behaviour, "when X
 happens, Y must happen" or "Y must never happen", and the agent adds the edge cases and asks where a rule is unclear.
-The agent writes the tests first, and the owner reviews them before any code is written. The code is then written
-with the tests as the guide, each test seen red before green. Tests go through the public entry points and describe
+The agent writes the tests first, and the owner reviews them before any code is written. In vibe and pop-in mode the
+cases are agreed before the mode starts instead, and the build does not stop for the review. Cases agreed before their
+code wait on the **Cases** line of the decision they check. The code is then written with the tests as the guide,
+each test seen red before green. Tests go through the public entry points and describe
 behaviour, not structure. Code whose design is still moving, such as a mechanic under ablation, is tried first and
 gets its tests once its rule is settled. A "must never" rule outside the world's handful of invariants is an example
 test, not a Hypothesis property.

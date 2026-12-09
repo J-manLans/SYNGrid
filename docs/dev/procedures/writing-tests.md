@@ -12,13 +12,16 @@ New rules get their tests before their code, and a roadmap step ends with a swee
 
 ## New code: tests first
 
-1. The owner states the rules as behaviour: "when X happens, Y must happen", or "Y must never happen". Add the edge
-   cases and rules the owner missed, and ask where a rule is unclear.
+1. Start from what is already agreed: the **Cases** lines of the decisions the code builds. Then the owner states the
+   rules as behaviour: "when X happens, Y must happen", or "Y must never happen". Add the edge cases and rules the
+   owner missed, and ask where a rule is unclear. A case agreed now and not tested yet goes on its decision's
+   **Cases** line; each case leaves it once it is a test.
 2. Close in on the rules together before writing anything, also when they come as a finished prompt. Review them
    against the code and give an opinion: what is missing, what is unclear, and how each rule would be tested. Write
    the tests once the owner and the agent agree.
 3. Write the tests, then stop. The owner reviews them before any code is written. They should read as the owner's
-   rules.
+   rules. In vibe and pop-in mode the cases are agreed before the mode starts, and the build does not stop here
+   (`modes.md`).
 4. Write the code with the tests as the guide, and see each test go red before it goes green.
 
 Tests go through the public entry points the rest of the code uses, and describe behaviour, not structure. Code whose

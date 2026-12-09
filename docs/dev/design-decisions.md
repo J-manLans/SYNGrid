@@ -3,14 +3,13 @@
 What is settled, why, and the alternatives someone might suggest again, so that nobody has to guess why something is
 shaped as it is or put back what was left out on purpose.
 
-The decisions live in `decisions/`, one file per area. A file stays under 2,500 words (`wc -w`); past that, the docs
-sweep proposes a split, and makes it once the owner agrees on the files. A part that is a topic of its own becomes a
-file beside it and an area of its own, as orb identity came out of orbs. Where no cut by topic is clean, the area
-becomes a folder with its name, and its parts are files inside it, cut by sub-topic and named plainly, as `testing/`
-is. The index keeps one heading for such an area, and reading the area in full means reading its folder. This file
-holds the principles
-most of them follow and an index of every decision by title, so a decision can be found by its name. Read the area's
-file in full before giving a design opinion in that area.
+The decisions live in `decisions/`, one file per area. A file stays under 2,500 words (`wc -w`); past that, the agent
+splits it as soon as it notices, without asking, and reports the new files ("How a doc grows", in `AGENTS.md`). A part
+that is a topic of its own becomes a file beside it and an area of its own, as orb identity came out of orbs. Where no
+cut by topic is clean, the area becomes a folder with its name, and its parts are files inside it, cut by sub-topic and
+named plainly, as `testing/` is. The index keeps one heading for such an area, and reading the area in full means
+reading its folder. This file holds the principles most of them follow and an index of every decision by title, so a
+decision can be found by its name. Read the area's file in full before giving a design opinion in that area.
 
 Written in the present tense, also when a decision is ahead of the code. Such an entry opens with a **Built by:**
 line, so the present tense is not read as what the code does today; an entry without one is built. The story of how
@@ -30,6 +29,12 @@ built, or "nothing on the roadmap yet" and what it waits on. The line goes when 
 **Why:** the reason.
 **Rejected:** alternatives worth not suggesting again, each with its reason.
 **Revisit if:** the condition that would reopen it.
+**Cases:** only while some are not yet tests: concrete examples agreed in talk, given this, expect that. Each case
+leaves when its test is written.
+
+**Cases** keeps what was agreed in talk until its part is built, so the tests do not start from scratch. A case sits
+under the decision it checks, not under a module, since the module may not exist yet, and it changes with the
+decision. A case that checks two decisions goes under the one it mainly checks and names the other by title.
 
 ---
 

@@ -214,3 +214,7 @@ output/
 .vscode/
 !.vscode/launch.json
 mutants/
+
+# The agent-docs starter, a clone of its own repository, and the owner's explaining levels
+starters/
+docs/dev/levels.md
